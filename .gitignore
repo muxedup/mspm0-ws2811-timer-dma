@@ -1,0 +1,17 @@
+# Build output (SysConfig regenerates ti_msp_dl_config.* on each build)
+Debug/
+Release/
+.ccs-temp/
+
+# Local editor and tool settings
+.vscode/
+.claude/
+.mcp.json
+CLAUDE.md
+.atlas/
+
+# Third-party datasheet
+*.PDF
+*.pdf
+
+.DS_Store
